@@ -46,10 +46,10 @@ const projects = [
 const aboutNow = [
   ["Based in", "Karachi, Pakistan"],
   ["Currently", "Software Engineer II @ Data Science Dojo"],
-  ["Focus", "Full-stack · RAG · Quality"],
-  ["Tooling", "TypeScript · Python · Azure"],
-  ["Education", "B.E. CISE, NED University · GPA 3.93"],
-  ["Certified", "AZ-900 · Claude Code in Action"],
+  ["Focus", "Frontend · Full-stack · AI · Quality"],
+  ["Tooling", "React · Next.js · TypeScript · Python"],
+  ["Education", "B.E. CISE, NED University · 2024 · GPA 3.93"],
+  ["Certified", "AZ-900 · Claude Code in Action · Agent Skills"],
 ];
 
 const stack = [
