@@ -25,8 +25,7 @@ const projects = [
     role: "Full-stack · AI",
     chips: ["Next.js", "FastAPI", "Gemini"],
     href: "https://genui-red-beta.vercel.app/",
-    // Add public/images/genui-cover.webp, then uncomment:
-    // cover: "/images/genui-cover.webp",
+    cover: "/images/genui-cover.webp",
   },
   // Rizq is hidden for now. Uncomment this block (and renumber) to show it again.
   // {
