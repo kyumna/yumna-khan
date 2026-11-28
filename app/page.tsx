@@ -18,32 +18,32 @@ const projects = [
   {
     num: "002",
     year: "2026",
-    tag: "Full-stack · Fintech",
-    name: "Rizq",
-    blurb:
-      "A mindful-money app that tracks income, savings and zakat. Live gold and silver nisab, automatic zakat-year tracking, monthly PDF reports and push reminders from a background worker.",
-    role: "Full-stack",
-    chips: ["Next.js", "FastAPI", "Celery"],
-    // Replace with your real Netlify URL after deploying (see DEPLOY.md in the rizq repo).
-    href: "https://rizq.netlify.app",
-    cover: "/images/rizq-cover.webp",
-  },
-  {
-    num: "003",
-    year: "2026",
     tag: "Full-stack · Generative AI",
     name: "genui",
     blurb:
       "Describe an interface and watch it become a working UI. A free LLM returns a validated JSON component tree that Next.js renders with safe, allow-listed components, with streaming chat, save and share links, and HTML export.",
     role: "Full-stack · AI",
     chips: ["Next.js", "FastAPI", "Gemini"],
-    // Swap for the live Vercel URL once you are happy with the deployed demo.
-    href: "https://github.com/kyumna/genui",
+    href: "https://genui-red-beta.vercel.app/",
     // Add public/images/genui-cover.webp, then uncomment:
     // cover: "/images/genui-cover.webp",
   },
+  // Rizq is hidden for now. Uncomment this block (and renumber) to show it again.
+  // {
+  //   num: "002",
+  //   year: "2026",
+  //   tag: "Full-stack · Fintech",
+  //   name: "Rizq",
+  //   blurb:
+  //     "A mindful-money app that tracks income, savings and zakat. Live gold and silver nisab, automatic zakat-year tracking, monthly PDF reports and push reminders from a background worker.",
+  //   role: "Full-stack",
+  //   chips: ["Next.js", "FastAPI", "Celery"],
+  //   // Replace with your real Netlify URL after deploying (see DEPLOY.md in the rizq repo).
+  //   href: "https://rizq.netlify.app",
+  //   cover: "/images/rizq-cover.webp",
+  // },
   {
-    num: "004",
+    num: "003",
     year: "2026",
     tag: "Testing · CI/CD",
     name: "E2E Framework",
@@ -53,7 +53,7 @@ const projects = [
     chips: ["Playwright", "Azure DevOps", "TypeScript"],
   },
   {
-    num: "005",
+    num: "004",
     year: "2026",
     tag: "AI Workflows · DX",
     name: "AI Dev Loop",
