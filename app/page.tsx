@@ -42,26 +42,6 @@ const projects = [
   //   href: "https://rizq.netlify.app",
   //   cover: "/images/rizq-cover.webp",
   // },
-  {
-    num: "003",
-    year: "2026",
-    tag: "Testing · CI/CD",
-    name: "E2E Framework",
-    blurb:
-      "A Playwright framework with self-provisioned, isolated test data and token-based CI auth, sharded across browsers in Azure DevOps.",
-    role: "Architecture · Quality",
-    chips: ["Playwright", "Azure DevOps", "TypeScript"],
-  },
-  {
-    num: "004",
-    year: "2026",
-    tag: "AI Workflows · DX",
-    name: "AI Dev Loop",
-    blurb:
-      "A Claude hooks, commands and skills workflow chaining UI/UX generation to full-stack code and tests, cutting delivery from ~4 hours to ~30 minutes.",
-    role: "Design · Tooling",
-    chips: ["Claude", "Next.js", "FastAPI"],
-  },
 ];
 
 const aboutNow = [
