@@ -27,20 +27,18 @@ const projects = [
     href: "https://genui-red-beta.vercel.app/",
     cover: "/images/genui-cover.webp",
   },
-  // Rizq is hidden for now. Uncomment this block (and renumber) to show it again.
-  // {
-  //   num: "002",
-  //   year: "2026",
-  //   tag: "Full-stack · Fintech",
-  //   name: "Rizq",
-  //   blurb:
-  //     "A mindful-money app that tracks income, savings and zakat. Live gold and silver nisab, automatic zakat-year tracking, monthly PDF reports and push reminders from a background worker.",
-  //   role: "Full-stack",
-  //   chips: ["Next.js", "FastAPI", "Celery"],
-  //   // Replace with your real Netlify URL after deploying (see DEPLOY.md in the rizq repo).
-  //   href: "https://rizq.netlify.app",
-  //   cover: "/images/rizq-cover.webp",
-  // },
+  {
+    num: "003",
+    year: "2026",
+    tag: "Full-stack · Fintech",
+    name: "Rizq",
+    blurb:
+      "A mindful-money app that tracks income, savings and zakat. Live gold and silver nisab, automatic zakat-year tracking, monthly PDF reports and push reminders from a background worker.",
+    role: "Full-stack",
+    chips: ["Next.js", "FastAPI", "Celery"],
+    href: "https://rizq-sepia.vercel.app/",
+    cover: "/images/rizq-cover.webp",
+  },
 ];
 
 const aboutNow = [
